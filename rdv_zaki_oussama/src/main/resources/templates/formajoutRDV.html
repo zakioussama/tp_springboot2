@@ -1,0 +1,26 @@
+<div class="container mt-5">
+    <h2>Nouveau Rendez-vous</h2>
+    <form th:action="@{/rdv/save}" method="post">
+        <div class="mb-3">
+            <label>Date rendez-vous :</label>
+            <input type="datetime-local" name="dateRDV" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label>Patient :</label>
+            <select name="patient" class="form-control">
+                <option th:each="p : ${patients}" th:value="${p.idPatient}" th:text="${p.nomPatient}"></option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label>Médecin :</label>
+            <select name="medecin" class="form-control">
+                <option th:each="m : ${medecins}" th:value="${m.idMedecin}" th:text="${m.nom}"></option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label>Remarque :</label>
+            <textarea name="remarque" class="form-control"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Save</button>
+    </form>
+</div>

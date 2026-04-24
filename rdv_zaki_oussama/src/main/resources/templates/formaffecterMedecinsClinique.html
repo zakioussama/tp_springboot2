@@ -1,0 +1,18 @@
+<div class="container mt-5">
+    <h2>Affecter des médecins aux cliniques</h2>
+    <form th:action="@{/clinique/saveAffectation}" method="post">
+        <div class="mb-3">
+            <label>Clinique :</label>
+            <select name="idClinique" class="form-control">
+                <option th:each="c : ${cliniques}" th:value="${c.idClinique}" th:text="${c.noClinique}"></option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label>Médecin :</label>
+            <select name="idMedecin" class="form-control">
+                <option th:each="m : ${medecins}" th:value="${m.idMedecin}" th:text="${m.nom}"></option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Affecter</button>
+    </form>
+</div>

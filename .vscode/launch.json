@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-RdvZakiOussamaApplication<rdv_zaki_oussama>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.projet.rdv_zaki_oussama.RdvZakiOussamaApplication",
+            "projectName": "rdv_zaki_oussama",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
